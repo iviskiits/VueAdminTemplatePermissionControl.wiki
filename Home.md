@@ -1,0 +1,2 @@
+Welcome to the VueAdminTemplatePermissionControl wiki!
+全システムのテンプレートとして、これから変更していく
